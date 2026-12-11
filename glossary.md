@@ -162,3 +162,22 @@ Cách dùng: gặp từ lạ trong tài liệu, tra ở đây trước. Từ nà
 | compounding errors | lỗi cộng dồn | lỗi mỗi bước nhân lên qua nhiều bước | 6 |
 | pass@1 | pass@1 | tỉ lệ đúng ngay lần chạy đầu | 6 |
 | guardrail | rào chắn | cơ chế kiểm tra/chặn đầu vào, đầu ra, hành động | 6 |
+
+## NLP cổ điển (GĐ 1b)
+| English | Tiếng Việt | Giải thích ngắn | GĐ |
+|---|---|---|---|
+| NLP (natural language processing) | xử lý ngôn ngữ tự nhiên | máy xử lý và hiểu văn bản | 1b |
+| preprocessing | tiền xử lý | làm sạch, chuẩn hóa văn bản trước khi đưa vào mô hình | 1b |
+| vectorization | vector hóa | biến văn bản thành vector số | 1b |
+| bag-of-words (BoW) | túi từ | đếm từ, bỏ qua thứ tự | 1b |
+| stemming / lemmatization | rút gọn gốc từ / đưa về dạng gốc | gom các biến thể của một từ | 1b |
+| stop words | từ dừng | từ rất phổ biến, ít thông tin (và, là, của) | 1b |
+| word2vec | word2vec | học vector từ bằng cách dự đoán từ lân cận | 1b |
+| NER (named entity recognition) | nhận diện thực thể có tên | tìm tên người, nơi chốn, tổ chức trong văn bản | 1b |
+| POS tagging | gán nhãn từ loại | xác định danh từ, động từ... | 1b |
+| sentiment analysis | phân tích cảm xúc | xác định văn bản tích cực hay tiêu cực | 1b |
+| RNN / LSTM | mạng hồi quy / LSTM | đọc từng từ, mang trạng thái ẩn qua các bước | 1b |
+| hidden state | trạng thái ẩn | bộ nhớ RNN truyền qua từng bước | 1b |
+| seq2seq | chuỗi sang chuỗi | encoder nén chuỗi vào, decoder sinh chuỗi ra | 1b |
+| encoder / decoder | bộ mã hóa / bộ giải mã | hai nửa của mô hình seq2seq | 1b |
+| NLI (natural language inference) | suy luận ngôn ngữ tự nhiên | xác định câu này suy ra, mâu thuẫn hay không liên quan câu kia | 1b |

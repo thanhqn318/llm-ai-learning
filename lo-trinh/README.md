@@ -12,6 +12,7 @@ Cốt lõi: **2 → 5 → 6**. Sau đó 1 và 3. Giai đoạn 0, 4, 7 học khi 
 | [06-agent.md](06-agent.md) | Agent | 24–28 | coding agent, bộ 20 tác vụ, báo cáo tấn công, dự án lớn 2 |
 | [00-toan.md](00-toan.md) | Toán đủ dùng | 1–2 | notebook toán |
 | [01-neural-net.md](01-neural-net.md) | Mạng nơ-ron từ gốc | 3–6 | micrograd, mô hình sinh tên, checklist |
+| [01b-nlp-co-ban.md](01b-nlp-co-ban.md) | NLP cơ bản (tùy chọn) | 6.5 | dòng thời gian BoW → word2vec → RNN → attention |
 | [03-post-training.md](03-post-training.md) | Từ base đến trợ lý | 13–16 | mô hình LoRA, bảng so sánh 3 phương án |
 | [04-inference.md](04-inference.md) | Suy luận và hệ thống | 17–18 | benchmark, ước lượng chi phí |
 | [07-deploy.md](07-deploy.md) | Triển khai | 29–32 | dịch vụ cloud, bài tổng kết, hồ sơ |
@@ -25,3 +26,6 @@ Cốt lõi: **2 → 5 → 6**. Sau đó 1 và 3. Giai đoạn 0, 4, 7 học khi 
 
 ## Lưu ý về tài liệu
 Tên bài báo, video, sách trong các file là những nguồn tôi biết đến; hãy tìm lại link hiện hành khi học vì có thể đã đổi hoặc có phiên bản mới. Bảng giá API, tên model, phiên bản thư viện thay đổi nhanh nên luôn tra lại tại thời điểm làm.
+
+## Tài liệu tham khảo bổ sung
+Ảnh trong `../tai-lieu/` (roadmap, NLP cơ bản, bảng NLP tasks) lấy từ video của kênh Viet Nguyen AI, dùng cho học cá nhân. Giữ repo ở chế độ private.
